@@ -80,61 +80,61 @@ The global property and casualty (P&C) policy and claims administration software
 
 
 
-- **[Openkoda](https://github.com/openkoda/openkoda)** [![GitHub stars](https://img.shields.io/github/stars/openkoda/openkoda?style=social&color=white)](https://github.com/openkoda/openkoda/stargazers)  
+- **[Openkoda](https://github.com/openkoda/openkoda)** [![GitHub_Stars](https://img.shields.io/github/stars/openkoda/openkoda?style=social&color=white)](https://github.com/openkoda/openkoda/stargazers)  
 
   Open-source policy administration system (PAS) for insurers, MGAs, and specialty insurers; covers full insurance lifecycle including product/rating, underwriting, policy administration, claims, billing, and reporting. AI Product Builder drafts products from plain-English briefs; MCP server connects AI assistants to live policy and claims data. Runs on cloud or on-premise with flat pricing and unlimited users.
 
 
 
-- **[Open Insurance Platform](https://github.com/aposin/openinsuranceplatform)** [![GitHub stars](https://img.shields.io/github/stars/aposin/openinsuranceplatform?style=social&color=white)](https://github.com/aposin/openinsuranceplatform/stargazers)  
+- **[Open Insurance Platform](https://github.com/aposin/openinsuranceplatform)** [![GitHub_Stars](https://img.shields.io/github/stars/aposin/openinsuranceplatform?style=social&color=white)](https://github.com/aposin/openinsuranceplatform/stargazers)  
 
   Enterprise-grade open-source core insurance platform designed to cover all classes of business, featuring modular architecture for party management, contract/policy administration, claims management, and a business rule/workflow engine.
 
 
 
-- **[Insurance Management System](https://github.com/VINAYKUMARKUNDER/Insurance-Management-System)** [![GitHub stars](https://img.shields.io/github/stars/VINAYKUMARKUNDER/Insurance-Management-System?style=social&color=white)](https://github.com/VINAYKUMARKUNDER/Insurance-Management-System/stargazers)  
+- **[Insurance Management System](https://github.com/VINAYKUMARKUNDER/Insurance-Management-System)** [![GitHub_Stars](https://img.shields.io/github/stars/VINAYKUMARKUNDER/Insurance-Management-System?style=social&color=white)](https://github.com/VINAYKUMARKUNDER/Insurance-Management-System/stargazers)  
 
   RESTful API built with Java 17, Spring Boot 3, Hibernate, MySQL, and Swagger covering client registration, policy creation, and claims tracking/status updates for administrators and end-users.
 
 
 
-- **[openIMIS (Employment Injury Insurance)](https://github.com/openimis/openimis-be_py)** [![GitHub stars](https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white)](https://github.com/openimis/openimis-be_py/stargazers)  
+- **[openIMIS (Employment Injury Insurance)](https://github.com/openimis/openimis-be_py)** [![GitHub_Stars](https://img.shields.io/github/stars/openimis/openimis-be_py?style=social&color=white)](https://github.com/openimis/openimis-be_py/stargazers)  
 
   Versatile open-source solution for social protection schemes, with a dedicated employment injury insurance module covering employer/employee enrollment, accident reporting, health service claims, salary compensation calculation, and claims processing/payment. Brings employee, employer, healthcare provider, and payer data into a single platform.
 
 
 
-- **[Yosef](https://github.com/elyosemite/Yosef)** [![GitHub stars](https://img.shields.io/github/stars/elyosemite/Yosef?style=social&color=white)](https://github.com/elyosemite/Yosef/stargazers)  
+- **[Yosef](https://github.com/elyosemite/Yosef)** [![GitHub_Stars](https://img.shields.io/github/stars/elyosemite/Yosef?style=social&color=white)](https://github.com/elyosemite/Yosef/stargazers)  
 
   Open-source insurance microservices platform built with .NET C#, Python, TypeScript, and Gleam; includes Claim Service managing full lifecycle from first notice of loss through investigation, assessment, approval/rejection, and settlement. Identity via KeyCloak, secrets via Vault, observability via Prometheus/Jaeger/Grafana.
 
 
 
-- **[AI Claims Agent (LangGraph)](https://github.com/sap156/AI-Claims-Agent-LangGraph)** [![GitHub stars](https://img.shields.io/github/stars/sap156/AI-Claims-Agent-LangGraph?style=social&color=white)](https://github.com/sap156/AI-Claims-Agent-LangGraph/stargazers)  
+- **[AI Claims Agent (LangGraph)](https://github.com/sap156/AI-Claims-Agent-LangGraph)** [![GitHub_Stars](https://img.shields.io/github/stars/sap156/AI-Claims-Agent-LangGraph?style=social&color=white)](https://github.com/sap156/AI-Claims-Agent-LangGraph/stargazers)  
 
   Agentic workflow utilizing LangGraph and LLMs to automate claim evaluation, risk assessment, and validation checking against historical databases.
 
 
 
-- **[Insurance Claim Registration](https://github.com/saitamacodex/InsuranceClaimRegistration)** [![GitHub stars](https://img.shields.io/github/stars/saitamacodex/InsuranceClaimRegistration?style=social&color=white)](https://github.com/saitamacodex/InsuranceClaimRegistration/stargazers)  
+- **[Insurance Claim Registration](https://github.com/saitamacodex/InsuranceClaimRegistration)** [![GitHub_Stars](https://img.shields.io/github/stars/saitamacodex/InsuranceClaimRegistration?style=social&color=white)](https://github.com/saitamacodex/InsuranceClaimRegistration/stargazers)  
 
   Role-based web portal built with Java Servlets, JSP, MySQL, and Bootstrap separating workflows for Claim Adjusters (Admins), Claim Handlers (Agents), and Insured parties.
 
 
 
-- **[JLT Use Case (Workers' Comp ML)](https://github.com/vishalsharma3003/JLTUseCase)** [![GitHub stars](https://img.shields.io/github/stars/vishalsharma3003/JLTUseCase?style=social&color=white)](https://github.com/vishalsharma3003/JLTUseCase/stargazers)  
+- **[JLT Use Case (Workers' Comp ML)](https://github.com/vishalsharma3003/JLTUseCase)** [![GitHub_Stars](https://img.shields.io/github/stars/vishalsharma3003/JLTUseCase?style=social&color=white)](https://github.com/vishalsharma3003/JLTUseCase/stargazers)  
 
   Machine learning pipeline targeting US Workers' Compensation risk analysis, focusing on predicting high-cost claims, analyzing injury descriptions via NLP, and forecasting litigation risk.
 
 
 
-- **[Athena AI](https://github.com/cpetrula/athena-ai)** [![GitHub stars](https://img.shields.io/github/stars/cpetrula/athena-ai?style=social&color=white)](https://github.com/cpetrula/athena-ai/stargazers)  
+- **[Athena AI](https://github.com/cpetrula/athena-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/cpetrula/athena-ai?style=social&color=white)](https://github.com/cpetrula/athena-ai/stargazers)  
 
   Modern Workers' Compensation application built with Vue.js featuring AI-driven component layout, role-based access, claim summary/timeline widgets, policy lists, and AI insights. MIT licensed; frontend-focused with planned OpenAI integration for real AI insights.
 
 
 
-- **[Insurance ERP](https://github.com/wasksofts-technology/insurance-erp)** [![GitHub stars](https://img.shields.io/github/stars/wasksofts-technology/insurance-erp?style=social&color=white)](https://github.com/wasksofts-technology/insurance-erp/stargazers)  
+- **[Insurance ERP](https://github.com/wasksofts-technology/insurance-erp)** [![GitHub_Stars](https://img.shields.io/github/stars/wasksofts-technology/insurance-erp?style=social&color=white)](https://github.com/wasksofts-technology/insurance-erp/stargazers)  
 
   PHP-based enterprise ERP structure centralizing policy management, customer relationships, compliance, and claims processing for multi-tiered insurance distribution.
 
